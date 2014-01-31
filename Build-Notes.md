@@ -7,4 +7,9 @@
 * source bin/setup_runtime.sh or bin/setup_runtime.csh in the UV-CDAT's install directory
 * run python setup.py install in the uvcmetrics's source directory
 
+# Database Initialization
+* run python manage.py syncdb  (if using sqlite3, this will create a database file as specified in the database NAME field inside settings.py which should be an absolute path).
+
+
+
  
