@@ -23,10 +23,18 @@ install uvcdat first, now cdatweb
     cmake -DUVCDAT_DIR="${UVCDAT_INSTALL}" -DParaView_DIR="${UVCDAT_PARAVIEW}" /var/www/uvcdat-cdatweb
     make
 
-set up the project
+set up the project 
+* use uvcdat python
+* use uvcdat pip
 
     cd /var/www/uvcdat-cdatweb
     pip install -U -r requirements.txt
+
+find and install libxml2-python-2.6.21.tar.gz
+
+    tar -xvf libxml2-python-2.6.21.tar.gz
+    cd libxml2-python-2.6.21
+    python setup.py install 
         
 run the project
 
