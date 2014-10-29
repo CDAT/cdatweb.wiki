@@ -1,4 +1,6 @@
-    #Python
+.bashrc
+ 
+   #Python
     PIP_CERT="/etc/pki/tls/certs/cspca.crt"
     export PIP_CERT
 
@@ -15,14 +17,23 @@
     export UVCDAT_ANONYMOUS_LOG="yes"
     source /usr/local/uvcdat/14-29-10/bin/setup_runtime.sh
 
+install uvcdat first, now cdatweb
+
     cd /var/www/uvcdat-cdatweb-build/
     cmake -DUVCDAT_DIR="${UVCDAT_INSTALL}" -DParaView_DIR="${UVCDAT_PARAVIEW}" /var/www/uvcdat-cdatweb
     make
 
+set up the project
+
     cd /var/www/uvcdat-cdatweb
     pip install -U -r requirements.txt
         
+run the project
+
     /var/www/uvcdat-cdatweb-build/bin/uweb-server 
+
+stop the project
+
     killall python 
     ps aux | grep -i manage
     
