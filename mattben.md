@@ -23,6 +23,6 @@
     pip install -U -r requirements.txt
         
     /var/www/uvcdat-cdatweb-build/bin/uweb-server 
-    killall Python 
+    killall python 
     ps aux | grep -i manage
     
