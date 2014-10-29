@@ -45,3 +45,6 @@ stop the project
     killall python 
     ps aux | grep -i manage
     
+
+###ToDo
+* need to install vtk.web
