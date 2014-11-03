@@ -47,4 +47,5 @@ stop the project
     
 
 ###ToDo
-* need to install vtk.web
+* install vtk_web
+* install paraview_web
