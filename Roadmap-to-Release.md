@@ -1,18 +1,21 @@
 ## CDATWeb
 
-### Alpha 3.0 [Q1](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#241)
+### Alpha 3.0 Q1
 **End of March 2016**
 * replace hard coded file path in local_settings with a per user setting [#95](https://github.com/UV-CDAT/cdatweb/issues/95)
 * fix axis plot bug [#94](https://github.com/UV-CDAT/cdatweb/issues/94)
 * rebuild vis server with 2.4 [#93](https://github.com/UV-CDAT/cdatweb/issues/93)
 * update docker and documentation [#92](https://github.com/UV-CDAT/cdatweb/issues/92)
 
-### Beta [Q2](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-second-quarter-2016)
+### Beta 1.0 [Q2](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-second-quarter-2016)
 **End of June 2016**
 * display nice names for variables and templates [#90](https://github.com/UV-CDAT/cdatweb/issues/90)
 * make Vis server start script runnable for all locations [#83](https://github.com/UV-CDAT/cdatweb/issues/83)
 * improve interactive performance of plots [#80](https://github.com/UV-CDAT/cdatweb/issues/80)
 * resize event bug [#78](https://github.com/UV-CDAT/cdatweb/issues/78)
+
+### Beta 2.0 Q3
+* `Things that are not done and or arise` 
 
 ### 1.0  [Q4](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-fourth-quarter-2016)
 **End of December 2016**
