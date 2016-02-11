@@ -6,6 +6,7 @@
 * fix axis plot bug [#94](https://github.com/UV-CDAT/cdatweb/issues/94)
 * rebuild vis server with 2.4 [#93](https://github.com/UV-CDAT/cdatweb/issues/93)
 * update docker and documentation [#92](https://github.com/UV-CDAT/cdatweb/issues/92)
+* travis testing [#51](https://github.com/UV-CDAT/cdatweb/issues/51)
 
 ### Beta 1.0 [Q2](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-second-quarter-2016)
 **End of June 2016**
@@ -15,6 +16,7 @@
 * resize event bug [#78](https://github.com/UV-CDAT/cdatweb/issues/78)
 * Alpha version of new UI
 * ESGF authentication working with JPL
+* functional testing [#70](https://github.com/UV-CDAT/cdatweb/issues/70)
 
 ### Beta 2.0 Q3
 **End of September 2016**
@@ -29,5 +31,5 @@
 * new easier to use UI [#89](https://github.com/UV-CDAT/cdatweb/issues/89)
 * speed up issues [#87](https://github.com/UV-CDAT/cdatweb/issues/87)
 * mutiple view does not work due to VTKWeb [#58](https://github.com/UV-CDAT/cdatweb/issues/58)
-* functional testing [#70](https://github.com/UV-CDAT/cdatweb/issues/70)
-* travis testing [#51](https://github.com/UV-CDAT/cdatweb/issues/51)
+* functional testing at 90% [#70](https://github.com/UV-CDAT/cdatweb/issues/70)
+* travis testing at 90% [#51](https://github.com/UV-CDAT/cdatweb/issues/51)
