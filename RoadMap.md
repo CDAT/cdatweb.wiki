@@ -1,0 +1,25 @@
+## CDATWeb
+
+### Alpha 3.0 Q1
+
+* replace hard coded file path in local_settings with a per user setting
+* fix axis plot bug
+* rebuild vis server with 2.4 [#93](https://github.com/UV-CDAT/cdatweb/issues/93)
+* update docker and documentation [#92](https://github.com/UV-CDAT/cdatweb/issues/92)
+
+### Beta [Q2](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-second-quarter-2016)
+
+* display nice names for variables and templates [#90](https://github.com/UV-CDAT/cdatweb/issues/90)
+* make Vis server start script runnable for all locations [#83](https://github.com/UV-CDAT/cdatweb/issues/83)
+* improve interactive performance of plots [#80](https://github.com/UV-CDAT/cdatweb/issues/80)
+* resize event bug [#78](https://github.com/UV-CDAT/cdatweb/issues/78)
+
+### 1.0  [Q4](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-fourth-quarter-2016)
+
+* ESGF authentication [#67](https://github.com/UV-CDAT/cdatweb/issues/67)
+* ESGF permission redirect [#88](https://github.com/UV-CDAT/cdatweb/issues/88)
+* new easier to use UI [#89](https://github.com/UV-CDAT/cdatweb/issues/89)
+* speed up issues [#87](https://github.com/UV-CDAT/cdatweb/issues/87)
+* mutiple view does not work due to VTKWeb [#58](https://github.com/UV-CDAT/cdatweb/issues/58)
+* functional testing [#70](https://github.com/UV-CDAT/cdatweb/issues/70)
+* travis testing [#51](https://github.com/UV-CDAT/cdatweb/issues/51)
