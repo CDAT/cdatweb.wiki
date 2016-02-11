@@ -17,7 +17,7 @@
 ### Beta 2.0 Q3
 * `Things that are not done and or arise` 
 
-### 1.0  [Q4](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-fourth-quarter-2016)
+### CDATWeb 1.0  [Q4](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-fourth-quarter-2016)
 **End of December 2016**
 * ESGF authentication [#67](https://github.com/UV-CDAT/cdatweb/issues/67)
 * ESGF permission redirect [#88](https://github.com/UV-CDAT/cdatweb/issues/88)
