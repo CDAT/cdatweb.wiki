@@ -2,8 +2,8 @@
 
 ### Alpha 3.0
 **End of March 2016**
-* replace hard coded file path in local_settings with a per user setting
-* fix axis plot bug
+* replace hard coded file path in local_settings with a per user setting [#95](https://github.com/UV-CDAT/cdatweb/issues/95)
+* fix axis plot bug [#94](https://github.com/UV-CDAT/cdatweb/issues/94)
 * rebuild vis server with 2.4 [#93](https://github.com/UV-CDAT/cdatweb/issues/93)
 * update docker and documentation [#92](https://github.com/UV-CDAT/cdatweb/issues/92)
 
