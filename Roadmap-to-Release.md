@@ -17,12 +17,15 @@
 * Alpha version of new UI
 * ESGF authentication working with JPL
 * functional testing [#70](https://github.com/UV-CDAT/cdatweb/issues/70)
+* Kitware CDATWeb Stack Paper
+* LLNL CDATWeb Usage/Tech Paper
 
 ### Beta 2.0 Q3
 **End of September 2016**
 * `Things that are not done and or arise` 
 * revised Alpha of new UI
 * ESGF authentication working with LLNL
+* Kitware CDATWeb second paper
 
 ### CDATWeb 1.0  [Q4](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-fourth-quarter-2016)
 **End of December 2016**
