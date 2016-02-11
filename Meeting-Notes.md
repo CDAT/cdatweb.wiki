@@ -17,6 +17,7 @@ Recapped open issues, and Roadmap.
 * Email communication will be moved to uvcdat-devel mailing list.
 * Developer Docker setup [README](https://github.com/UV-CDAT/uvcdat/blob/master/deploy/docker/README.md)
 * CDATWeb papers coming in June, July and September
+* uvcdat.llnl.gov needs a CDATWeb project page, publications, usage, locations...
 
 
 
