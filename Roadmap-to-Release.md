@@ -15,6 +15,7 @@
 * resize event bug [#78](https://github.com/UV-CDAT/cdatweb/issues/78)
 
 ### Beta 2.0 Q3
+**End of September 2016**
 * `Things that are not done and or arise` 
 
 ### CDATWeb 1.0  [Q4](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release#due-for-release-fourth-quarter-2016)
