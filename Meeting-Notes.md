@@ -16,6 +16,7 @@ Recapped open issues, and Roadmap.
 * UI and Server testing should move in parallel with development.
 * Email communication will be moved to uvcdat-devel mailing list.
 * Developer Docker setup [README](https://github.com/UV-CDAT/uvcdat/blob/master/deploy/docker/README.md)
+* CDATWeb papers coming in June, July and September
 
 
 
