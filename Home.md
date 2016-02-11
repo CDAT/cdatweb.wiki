@@ -1,6 +1,2 @@
-Welcome to the uvis wiki!
+Welcome to the CDATWeb wiki!
 
-### Build UVIS
-https://github.com/UV-CDAT/uvis/wiki/Build-Notes
-
-### Run UVIS
